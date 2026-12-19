@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Glance Speed",
+    "slug": "glance-speed",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#05070A",
+    "splash": { "backgroundColor": "#05070A" },
+    "ios": {
+      "bundleIdentifier": "app.glancespeed.ios",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Glance uses your location to measure your speed and trip distance. It never leaves your phone.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "app.glancespeed.android",
+      "adaptiveIcon": {
+        "backgroundColor": "#05070A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-iap",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Glance uses your location to measure your speed and trip distance. It never leaves your phone."
+        }
+      ]
+    ]
+  }
+}
